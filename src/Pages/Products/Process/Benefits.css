@@ -1,0 +1,75 @@
+.form-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  font-family: Arial;
+}
+
+h2 {
+  margin-top: 25px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="file"],
+.emoji-input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.emoji-input {
+  max-width: 60px;
+  text-align: center;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  background: #005fcc;
+}
+
+.save-btn {
+  background: #28a745;
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  font-size: 17px;
+}
+
+.save-btn:hover {
+  background: #1e7e34;
+}
+
+.delete {
+  font-size: 20px;
+  cursor: pointer;
+  color: red;
+}

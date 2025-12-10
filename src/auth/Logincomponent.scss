@@ -1,0 +1,25 @@
+.login-component{
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    .form-container{
+        display: flex;
+        flex-direction: column;
+        padding: 60px;
+        width: 500px;
+    }
+}
+.btn{
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 12px;
+    padding-bottom: 15px;
+}
+.text-field {
+margin-bottom: 20px !important;
+}
+.submit-btn{
+  margin-top: 20px !important;  
+}

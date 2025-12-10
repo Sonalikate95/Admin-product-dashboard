@@ -1,0 +1,24 @@
+/* .circle-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 3px solid #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.circle.active {
+  border-color: #4caf50;
+  background: #4caf50;
+  color: white;
+} */

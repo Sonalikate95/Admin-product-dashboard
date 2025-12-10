@@ -1,0 +1,55 @@
+.add-container {
+  width: 600px;
+  background: #fff;
+  padding: 20px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ddd;
+}
+.step-indicator-container {
+  padding-bottom: 30px !important; 
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+textarea, input, select {
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.next-btn, .submit-btn, .back-btn {
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.next-btn { background: #1976d2; color: white; }
+.submit-btn { background: #4caf50; color: white; }
+.back-btn { background: gray; color: white; }
+
+.btn-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+
